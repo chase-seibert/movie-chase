@@ -201,7 +201,8 @@ def build(feed, output, homepage):
     as_of = date_value(snapshot["as_of"])
     snapshot_note = f'<p>U.S. release dates · Snapshot from <time datetime="{as_of}">{date_label(as_of)}</time>.</p>'
     html = (SOURCE / "index.html").read_text(encoding="utf-8")
-    html = html.replace("<!-- MOVIES -->", "".join(cards)).replace("<!-- SNAPSHOT -->", snapshot_note)
+    html = html.replace("        <!-- MOVIES -->", "".join(cards).lstrip("\n"))
+    html = html.replace("<!-- SNAPSHOT -->", snapshot_note)
 
     calendar_dir = output / "calendar"
     calendar_dir.mkdir(parents=True, exist_ok=True)

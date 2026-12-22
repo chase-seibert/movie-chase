@@ -17,4 +17,6 @@ Ratings and the calendar choice use browser local storage. Localhost, a LAN addr
 
 `build/site/` is the self-contained static site output. Artwork and trailers reference the public URLs in the feed. The output includes relative asset and calendar paths and a `.nojekyll` marker for eventual GitHub Pages use.
 
-When the public homepage URL is known, pass it when building so that each calendar event points back to the published homepage. For example, `make site-build SITE_URL=https://YOUR_ACCOUNT.github.io/movie-chase/`.
+The public homepage is [Movie Chase](https://chase-seibert.github.io/movie-chase-site/). Build with `make site-build SITE_URL=https://chase-seibert.github.io/movie-chase-site/` so calendar events point back to it.
+
+GitHub Pages serves the generated site from the `main` branch of [movie-chase-site](https://github.com/chase-seibert/movie-chase-site). The app source lives in the private `movie-chase` repository. Publish the generated HTML, CSS, JavaScript, Credits logo, calendar files, and `.nojekyll` from `build/site/`.
