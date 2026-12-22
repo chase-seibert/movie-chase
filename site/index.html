@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Discover popular trailers for upcoming theatrical releases and set a reminder for the movies you want to see.">
+  <title>Movie Chase | Upcoming Movie Trailers</title>
+  <link rel="stylesheet" href="movie-chase.css">
+  <script defer src="movie-chase.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="film" viewBox="0 0 24 24">
+      <rect x="3" y="4" width="18" height="16" rx="2"/>
+      <path d="M7 4v16m10-16v16M3 9h4m-4 6h4m10-6h4m-4 6h4m-11-6 4 3-4 3z"/>
+    </symbol>
+    <symbol id="search-icon" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m16 16 4.1 4.1"/></symbol>
+    <symbol id="settings" viewBox="0 0 24 24">
+      <path d="M4 6h5m4 0h7M4 12h11m4 0h1M4 18h2m4 0h10"/>
+      <circle cx="11" cy="6" r="2"/><circle cx="17" cy="12" r="2"/><circle cx="8" cy="18" r="2"/>
+    </symbol>
+    <symbol id="thumb" viewBox="0 0 24 24"><path d="M7 10v10H3V10zm0 0 4-7a3 3 0 0 1 2 3l-.5 3H19a2 2 0 0 1 2 2.5l-1.6 6.8a2.2 2.2 0 0 1-2.2 1.7H7"/></symbol>
+    <symbol id="calendar" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="16" rx="2"/>
+      <path d="M16 3v4M8 3v4m-5 3h18m-12 6h6m-3-3v6"/>
+    </symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"/></symbol>
+  </svg>
+
+  <main class="page">
+    <header class="masthead">
+      <div class="masthead-row">
+        <h1><svg aria-hidden="true"><use href="#film"/></svg> Movie Chase</h1>
+        <div class="toolbar">
+          <button class="button" id="search-toggle" type="button" aria-label="Search movies" aria-expanded="false" aria-controls="movie-search">
+            <svg aria-hidden="true"><use href="#search-icon"/></svg>
+            <span aria-hidden="true" hidden>×</span>
+          </button>
+          <button class="button" id="calendar-settings" type="button" aria-label="Calendar settings" aria-haspopup="dialog">
+            <svg aria-hidden="true"><use href="#settings"/></svg>
+          </button>
+        </div>
+      </div>
+      <p>Watching previews at the theater? Set a reminder for the movies you want to see.</p>
+    </header>
+
+    <label class="search" id="movie-search" hidden>
+      <svg aria-hidden="true"><use href="#search-icon"/></svg>
+      <span class="sr-only">Search by movie title</span>
+      <input id="query" type="search" placeholder="Search by movie title" autocomplete="off" spellcheck="false">
+    </label>
+
+    <section aria-labelledby="feed-title">
+      <div class="feed-heading">
+        <h2 id="feed-title">Popular trailers for upcoming theatrical releases</h2>
+        <span id="feed-count"></span>
+      </div>
+      <ol class="movies" id="movies" role="list" aria-label="Ranked movie trailers">
+        <!-- MOVIES -->
+      </ol>
+      <p class="empty" id="empty" hidden>No matches. Try a few letters from the title.</p>
+    </section>
+
+    <footer>
+      <!-- SNAPSHOT -->
+      <a href="credits.html">Credits</a>
+    </footer>
+    <p class="notice" id="notice" role="status"></p>
+    <noscript><p>Turn on JavaScript to search, rate movies, and choose a calendar.</p></noscript>
+  </main>
+
+  <dialog id="movie-detail" aria-labelledby="movie-title">
+    <div class="dialog-body">
+      <div class="dialog-heading">
+        <h2 id="movie-title"></h2>
+        <button class="button close" type="button" data-close aria-label="Close movie details">×</button>
+      </div>
+      <p class="detail-date" id="movie-date"></p>
+      <p class="detail-description" id="movie-description"></p>
+      <div class="detail-actions">
+        <a class="button" id="trailer-link" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#play"/></svg> Watch trailer</a>
+        <span id="detail-quick-actions"></span>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="calendar-dialog" aria-labelledby="calendar-title">
+    <div class="dialog-body">
+      <div class="dialog-heading">
+        <h2 id="calendar-title">Choose a calendar</h2>
+        <button class="button close" type="button" data-close aria-label="Close calendar chooser">×</button>
+      </div>
+      <p class="muted">Movie Chase remembers your choice on this browser.</p>
+      <div class="calendar-options" role="group" aria-label="Calendar options">
+        <button class="button calendar-option" type="button" data-method="apple">
+          <strong>Apple Calendar</strong><span>Open an iCalendar file.</span>
+        </button>
+        <button class="button calendar-option" type="button" data-method="google">
+          <strong>Google Calendar</strong><span>Open a prefilled event in Google Calendar.</span>
+        </button>
+        <button class="button calendar-option" type="button" data-method="ics">
+          <strong>Outlook or other calendar</strong><span>Download an .ics file to import.</span>
+        </button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
