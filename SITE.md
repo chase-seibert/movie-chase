@@ -15,8 +15,8 @@ Ratings and the calendar choice use browser local storage. Localhost, a LAN addr
 
 ## Static output
 
-`build/site/` is the self-contained static site output. Artwork and trailers reference the public URLs in the feed. The output includes relative asset and calendar paths and a `.nojekyll` marker for eventual GitHub Pages use.
+`build/site/` is the static site output. The homepage includes its CSS and JavaScript, and the editable sources live in `site/`. Movie posters use TMDB’s 154-pixel-wide thumbnails when the feed supplies a 500-pixel-wide TMDB URL. The first two posters load eagerly, and the others use browser lazy loading. Trailer links and the JSON snapshot retain their original URLs. Site links and calendar file paths work under a repository subpath.
 
 The public homepage is [Movie Chase](https://chase-seibert.github.io/movie-chase-site/). Build with `make site-build SITE_URL=https://chase-seibert.github.io/movie-chase-site/` so calendar events point back to it.
 
-GitHub Pages serves the generated site from the `main` branch of [movie-chase-site](https://github.com/chase-seibert/movie-chase-site). The app source lives in the private `movie-chase` repository. Publish the generated HTML, CSS, JavaScript, Credits logo, calendar files, and `.nojekyll` from `build/site/`.
+GitHub Pages serves the generated site from the `main` branch of [movie-chase-site](https://github.com/chase-seibert/movie-chase-site). The app source lives in the private `movie-chase` repository. Publish the generated HTML, Credits stylesheet and logo, calendar files, and `.nojekyll` from `build/site/`.

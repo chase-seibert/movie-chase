@@ -156,13 +156,23 @@ def calendar_file(movie, key, day, homepage, timestamp):
     return b"\r\n".join(fold_line(line) for line in lines) + b"\r\n"
 
 
+def poster_thumbnail(artwork):
+    url = urlsplit(artwork)
+    if url.hostname == "image.tmdb.org" and url.path.startswith("/t/p/w500/"):
+        return urlunsplit(url._replace(path=url.path.replace("/t/p/w500/", "/t/p/w154/", 1)))
+    return artwork
+
+
 def movie_card(movie, key, day, homepage, *, eager):
     title = escape(movie["title"])
     calendar_url = escape(google_calendar_url(movie, day, homepage)) if day else ""
     calendar_file_url = f"calendar/{key}.ics" if day else ""
     artwork = movie.get("artwork_url")
     loading = "eager" if eager else "lazy"
-    image = f'<img src="{escape(artwork)}" alt="" loading="{loading}" decoding="async">' if artwork else ""
+    image = (
+        f'<img src="{escape(poster_thumbnail(artwork))}" alt="" loading="{loading}" decoding="async">'
+        if artwork else ""
+    )
     calendar_label = f"Add {title} to calendar" if day else f"Calendar unavailable for {title}. Release date TBA."
     disabled = "" if day else " disabled"
     return f"""
@@ -194,13 +204,17 @@ def build(feed, output, homepage):
     for index, movie in enumerate(movies):
         key = movie_key(movie)
         day = date_value(movie["release_date"]) if movie.get("release_date") is not None else None
-        cards.append(movie_card(movie, key, day, homepage, eager=index < 8))
+        cards.append(movie_card(movie, key, day, homepage, eager=index < 2))
         if day:
             calendar_files[f"{key}.ics"] = calendar_file(movie, key, day, homepage, timestamp)
 
     as_of = date_value(snapshot["as_of"])
     snapshot_note = f'<p>U.S. release dates · Snapshot from <time datetime="{as_of}">{date_label(as_of)}</time>.</p>'
     html = (SOURCE / "index.html").read_text(encoding="utf-8")
+    css = (SOURCE / "movie-chase.css").read_text(encoding="utf-8").rstrip()
+    javascript = (SOURCE / "movie-chase.js").read_text(encoding="utf-8").rstrip()
+    html = html.replace("<!-- INLINE STYLES -->", f"<style>\n{css}\n</style>")
+    html = html.replace("<!-- INLINE SCRIPT -->", f"<script>\n{javascript}\n</script>")
     html = html.replace("        <!-- MOVIES -->", "".join(cards).lstrip("\n"))
     html = html.replace("<!-- SNAPSHOT -->", snapshot_note)
 
@@ -208,7 +222,7 @@ def build(feed, output, homepage):
     calendar_dir.mkdir(parents=True, exist_ok=True)
     for filename, content in calendar_files.items():
         (calendar_dir / filename).write_bytes(content)
-    for filename in ("movie-chase.css", "movie-chase.js", "credits.html", "tmdb-logo.svg"):
+    for filename in ("movie-chase.css", "credits.html", "tmdb-logo.svg"):
         shutil.copyfile(SOURCE / filename, output / filename)
     (output / "trailers.json").write_bytes(raw_feed)
     (output / ".nojekyll").touch()
