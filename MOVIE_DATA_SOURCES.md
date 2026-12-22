@@ -2,13 +2,13 @@
 
 Research checked December 21, 2026. The shortlist assumes a U.S. theatrical launch.
 
-**Use TMDB for both the movie catalog and a daily “Top 10 Upcoming Trailers.”** Rank upcoming movies by TMDB movie popularity and display one official trailer per title. The ranking reflects interest in the movies. [TMDB popularity](https://developer.themoviedb.org/docs/popularity-and-trending) · [TMDB movie videos](https://developer.themoviedb.org/reference/movie-videos)
+**Use TMDB for both the movie catalog and a daily “Top 20 Upcoming Trailers.”** Rank upcoming movies by TMDB movie popularity and display one official trailer per title. The ranking reflects interest in the movies. [TMDB popularity](https://developer.themoviedb.org/docs/popularity-and-trending) · [TMDB movie videos](https://developer.themoviedb.org/reference/movie-videos)
 
-## Top 10 upcoming trailers
+## Top 20 upcoming trailers
 
 1. Use TMDB `/discover/movie` with `region=US`, theatrical release types `2|3`, a release window from today through the next 12 months, and `sort_by=popularity.desc`. Confirm the U.S. theatrical date for each title against `/movie/{movie_id}/release_dates`. [Discover movies](https://developer.themoviedb.org/reference/discover-movie) · [Region filters](https://developer.themoviedb.org/docs/region-support) · [Release dates](https://developer.themoviedb.org/reference/movie-release-dates)
-2. Fetch `/movie/{movie_id}/videos` for the top candidates. Prefer an embeddable English-language official trailer, with an official teaser as the fallback. Keep one entry per movie and continue down the results until ten titles have a playable video or the list is exhausted. Refresh daily. [Movie videos](https://developer.themoviedb.org/reference/movie-videos) · [YouTube embedded player](https://developers.google.com/youtube/player_parameters)
-3. Use “Top 10 Upcoming Trailers” for the section and “Ranked by movie popularity on TMDB” for the source label. A movie can appear as soon as it has a qualifying release date and an official video.
+2. Fetch `/movie/{movie_id}/videos` for the top candidates. Prefer an embeddable English-language official trailer, with an official teaser as the fallback. Keep one entry per movie and continue down the results until twenty titles have a playable video or the list is exhausted. Refresh daily. [Movie videos](https://developer.themoviedb.org/reference/movie-videos) · [YouTube embedded player](https://developers.google.com/youtube/player_parameters)
+3. Use “Top 20 Upcoming Trailers” for the section and “Ranked by movie popularity on TMDB” for the source label. A movie can appear as soon as it has a qualifying release date and an official video.
 
 For a quick manual check of what people are watching, W2TCH publishes a daily chart ranked by new YouTube views across movies and TV. Its December 21 chart included *The Lord of the Rings: The Hunt for Gollum*, *Jumanji: Open World*, and *Sonic the Hedgehog 4*. Top Movie Trailers publishes a separate trending chart based on its own trailer score. I found public charts for both sources. Feed access and in-app redistribution terms are unverified. [W2TCH daily chart](https://w2tch.com/trailers/) · [Top Movie Trailers chart](https://topmovietrailers.com/trending) · [Trailer Score methodology](https://topmovietrailers.com/how-we-rate-movie-trailers)
 
