@@ -3,18 +3,18 @@ VERSION:2.0
 PRODID:-//Movie Chase//Movie Release Reminder//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:look-back@movie-chase
-DTSTAMP:20261222T182533Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Look Back in theaters
+UID:at-home-focker-in-law-rent@movie-chase
+DTSTAMP:20261226T172805Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Focker In-Law available to rent
 DESCRIPTION:Created by https://chase-seibert.github.io/movie-chase/
 URL:https://chase-seibert.github.io/movie-chase/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:PT9H
 ACTION:DISPLAY
-DESCRIPTION:Look Back in theaters
+DESCRIPTION:Focker In-Law available to rent
 END:VALARM
 END:VEVENT
 END:VCALENDAR

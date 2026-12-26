@@ -3,18 +3,18 @@ VERSION:2.0
 PRODID:-//Movie Chase//Movie Release Reminder//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:gatto@movie-chase
-DTSTAMP:20261222T182533Z
-DTSTART;VALUE=DATE:20270305
-DTEND;VALUE=DATE:20270306
-SUMMARY:Gatto in theaters
+UID:focker-in-law@movie-chase
+DTSTAMP:20261226T172805Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Focker In-Law in theaters
 DESCRIPTION:Created by https://chase-seibert.github.io/movie-chase/
 URL:https://chase-seibert.github.io/movie-chase/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:PT9H
 ACTION:DISPLAY
-DESCRIPTION:Gatto in theaters
+DESCRIPTION:Focker In-Law in theaters
 END:VALARM
 END:VEVENT
 END:VCALENDAR
