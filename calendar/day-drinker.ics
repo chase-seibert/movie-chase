@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Movie Chase//Movie Release Reminder//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:day-drinker@movie-chase
+DTSTAMP:20261228T174259Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Day Drinker in theaters
+DESCRIPTION:Created by https://chase-seibert.github.io/movie-chase/
+URL:https://chase-seibert.github.io/movie-chase/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:PT9H
+ACTION:DISPLAY
+DESCRIPTION:Day Drinker in theaters
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Movie Chase//Movie Release Reminder//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:at-home-forgotten-island-stream@movie-chase
+DTSTAMP:20261228T174259Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Forgotten Island streaming on Peacock
+DESCRIPTION:Created by https://chase-seibert.github.io/movie-chase/
+URL:https://chase-seibert.github.io/movie-chase/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:PT9H
+ACTION:DISPLAY
+DESCRIPTION:Forgotten Island streaming on Peacock
+END:VALARM
+END:VEVENT
+END:VCALENDAR
