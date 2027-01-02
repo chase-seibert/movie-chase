@@ -97,7 +97,9 @@
       "rank": 9,
       "chart_rank": 20,
       "artwork_url": "https://image.tmdb.org/t/p/w500/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
-      "trailer_url": "https://www.youtube.com/watch?v=KsIH4VIRoB4"
+      "trailer_url": "https://www.youtube.com/watch?v=KsIH4VIRoB4",
+      "metascore": 70,
+      "metacritic_source_url": "https://en.wikipedia.org/wiki/River_%282026_film%29"
     },
     {
       "title": "Spider-Man: Beyond the Spider-Verse",
@@ -219,7 +221,9 @@
       "description": "Heroes from across the Marvel multiverse unite as Doctor Doom threatens their worlds.",
       "artwork_url": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
       "trailer_url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
-      "source_url": "https://movies.disney.com/avengers-doomsday"
+      "source_url": "https://movies.disney.com/avengers-doomsday",
+      "metascore": 38,
+      "metacritic_source_url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
       "title": "Werwulf",
@@ -229,7 +233,9 @@
       "rank": 2,
       "chart_rank": 2,
       "release_date": "2026-12-25",
-      "description": "In medieval England, a man cursed to become a werewolf with each full moon faces a hunt that threatens the people closest to him."
+      "description": "In medieval England, a man cursed to become a werewolf with each full moon faces a hunt that threatens the people closest to him.",
+      "metascore": 66,
+      "metacritic_source_url": "https://en.wikipedia.org/wiki/Werwulf"
     },
     {
       "title": "The Further Mis-Adventures of Cliff Booth",
@@ -239,7 +245,9 @@
       "trailer_url": "https://www.youtube.com/watch?v=RjEZaUBbUvU",
       "rank": 3,
       "chart_rank": 3,
-      "artwork_url": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
+      "artwork_url": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "metascore": 68,
+      "metacritic_source_url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
     },
     {
       "rank": 4,
@@ -249,7 +257,9 @@
       "description": "Now an emperor, Paul Atreides faces the consequences of his rise as former allies and new enemies challenge his rule.",
       "artwork_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "trailer_url": "https://www.dunemovie.com/trailer/",
-      "source_url": "https://www.dunemovie.com/trailer/"
+      "source_url": "https://www.dunemovie.com/trailer/",
+      "metascore": 67,
+      "metacritic_source_url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
     },
     {
       "title": "Jumanji: Open World",
@@ -259,7 +269,9 @@
       "rank": 5,
       "chart_rank": 5,
       "release_date": "2026-12-25",
-      "description": "The Jumanji players reunite when the game breaks out of its console and sends its dangers into their world."
+      "description": "The Jumanji players reunite when the game breaks out of its console and sends its dangers into their world.",
+      "metascore": 43,
+      "metacritic_source_url": "https://en.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
       "title": "Ray Gunn",
@@ -269,7 +281,9 @@
       "trailer_url": "https://www.youtube.com/watch?v=cW8PaAhqqvU",
       "rank": 6,
       "chart_rank": 6,
-      "artwork_url": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
+      "artwork_url": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "metascore": 72,
+      "metacritic_source_url": "https://en.wikipedia.org/wiki/Ray_Gunn"
     },
     {
       "title": "King",
@@ -289,7 +303,9 @@
       "rank": 8,
       "chart_rank": 9,
       "release_date": "2026-12-25",
-      "description": "John Tuggle, the last pick in the 1983 NFL Draft, fights to earn a place with the New York Giants in this true-story sports drama."
+      "description": "John Tuggle, the last pick in the 1983 NFL Draft, fights to earn a place with the New York Giants in this true-story sports drama.",
+      "metascore": 62,
+      "metacritic_source_url": "https://en.wikipedia.org/wiki/Mr._Irrelevant_%28film%29"
     }
   ],
   "streaming": {
