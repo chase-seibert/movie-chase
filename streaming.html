@@ -557,8 +557,6 @@ function updateReleases(today) {
     const group = date && date <= today ? "current" : "upcoming";
     groups[group].push(card);
   }
-  groups.upcoming.sort((first, second) =>
-    compareReleaseDates(first.dataset.releaseDate, second.dataset.releaseDate));
   for (const list of theaterLists) {
     const cards = groups[list.dataset.releases];
     if (cards.length !== list.children.length || cards.some((card, index) => list.children[index] !== card)) {
